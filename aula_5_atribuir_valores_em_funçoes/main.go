@@ -2,7 +2,6 @@ package main
 
 import "fmt"
 
-
 var title string
 
 func main() {
